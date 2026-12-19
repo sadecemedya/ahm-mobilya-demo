@@ -3,121 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AHM Mobilya · Yuvanızın İlk İmzası | Samsun</title>
-<meta name="description" content="AHM Mobilya Samsun showroom: yatak odası, yemek odası, koltuk takımı ve TV ünitesi koleksiyonları. Düğün paketinizi online oluşturun, senetli alışveriş seçenekleriyle evinizi kurun.">
+<title>AHM Mobilya | Düğün Paketleri, Yatak Odası, Koltuk Takımı · Samsun</title>
+<meta name="description" content="AHM Mobilya Tekkeköy/Samsun showroom: yatak odası, yemek odası, koltuk takımı ve TV ünitesi. Düğün paketinizi online hesaplayın, senetli alışverişle evinizi kurun.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#14110f">
+<meta name="theme-color" content="#111111">
 <link rel="icon" href="img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/CabinetGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Açılış -->
-<div class="intro" id="intro" aria-hidden="true">
-  <img src="img/logo-beyaz.png" alt="">
-  <span class="intro-line"></span>
-</div>
-
-<!-- Üst menü -->
 <header class="nav" id="nav">
   <a href="#" class="nav-logo" aria-label="AHM Mobilya ana sayfa">
     <img class="logo-light" src="img/logo-beyaz.png" alt="AHM Mobilya">
     <img class="logo-dark" src="img/logo.png" alt="AHM Mobilya">
   </a>
   <nav class="nav-links" aria-label="Ana menü">
-    <a href="#koleksiyon">Koleksiyonlar</a>
-    <a href="#paket">Düğün Paketi</a>
-    <a href="#tarz">Tarzını Bul</a>
+    <a href="#koleksiyon">Ürünler</a>
+    <a href="#paket">Düğün paketi</a>
+    <a href="#tarz">Size uygun takım</a>
     <a href="#showroom">Showroom</a>
   </nav>
   <div class="nav-cta">
     <a class="nav-tel" href="tel:+903622669796">0362 266 97 96</a>
-    <a class="btn btn-ghost" href="#paket">Paketimi oluştur</a>
     <button class="burger" id="burger" aria-label="Menüyü aç"><span></span><span></span></button>
   </div>
 </header>
 <div class="mnav" id="mnav">
-  <a href="#koleksiyon">Koleksiyonlar</a>
-  <a href="#paket">Düğün Paketi</a>
-  <a href="#tarz">Tarzını Bul</a>
+  <a href="#koleksiyon">Ürünler</a>
+  <a href="#paket">Düğün paketi</a>
+  <a href="#tarz">Size uygun takım</a>
   <a href="#showroom">Showroom</a>
   <a href="tel:+903622669796" class="mnav-tel">0362 266 97 96</a>
 </div>
 
-<!-- HERO: ışığı yak -->
+<!-- HERO -->
 <section class="hero" id="hero">
-  <div class="hero-stage" id="heroStage">
-    <div class="hero-slide is-on" data-name="İmaj Koleksiyonu" style="--img:url(img/imaj-1.webp)"></div>
-    <div class="hero-slide" data-name="Atlas Yatak Odası" style="--img:url(img/atlas-1.webp)"></div>
-    <div class="hero-slide" data-name="Gucci Premium Yemek Odası" style="--img:url(img/gucci-2.webp)"></div>
-    <div class="hero-slide" data-name="Didim Koltuk Takımı" style="--img:url(img/didim-1.webp)"></div>
+  <div class="hero-stage">
+    <div class="hero-slide is-on" data-id="imaj" style="--img:url(img/imaj-1.webp)"></div>
+    <div class="hero-slide" data-id="atlas" style="--img:url(img/atlas-1.webp)"></div>
+    <div class="hero-slide" data-id="gucci" style="--img:url(img/gucci-2.webp)"></div>
+    <div class="hero-slide" data-id="didim" style="--img:url(img/didim-1.webp)"></div>
   </div>
-  <div class="hero-shade"></div>
   <div class="hero-content">
-    <p class="eyebrow"><span class="dot"></span> Samsun · Tekkeköy Showroom</p>
-    <h1 class="hero-title">
-      <span class="line"><span>Yuvanızın</span></span>
-      <span class="line"><span><em>ilk imzası.</em></span></span>
-    </h1>
-    <p class="hero-sub">Yatak odasından salona, evinizi tek dokunuşla kurun. Paketinizi online oluşturun, showroomda dokunarak karar verin.</p>
+    <h1 class="hero-title">Ev kuranların<br>mobilyacısı.</h1>
+    <p class="hero-sub">Yatak odası, yemek odası, koltuk takımı. Tekkeköy showroomumuzda görün, paketinizi buradan hesaplayın.</p>
     <div class="hero-actions">
-      <a href="#paket" class="btn btn-red">Düğün paketimi oluştur</a>
-      <a href="#koleksiyon" class="btn btn-line">Koleksiyonu keşfet</a>
+      <a href="#paket" class="btn btn-red">Düğün paketini hesapla</a>
+      <a href="#koleksiyon" class="btn btn-white">Ürünlere bak</a>
     </div>
   </div>
-  <div class="hero-hint" id="heroHint"><span class="hint-ring"></span> İmleci gezdirin, odanın ışığını yakın</div>
-  <div class="hero-foot">
-    <div class="hero-now"><span class="now-k">Şu an sahnede</span><span class="now-v" id="heroName">İmaj Koleksiyonu</span></div>
-    <div class="hero-dots" id="heroDots"></div>
-    <div class="hero-scroll">Kaydır <i></i></div>
+  <p class="hero-hint" id="heroHint">Fareyi gezdirin, oda aydınlansın</p>
+  <div class="hero-bar">
+    <div class="hb-count"><span id="hbNo">01</span> / 04</div>
+    <div class="hb-prod">
+      <span class="hb-type" id="hbType">Yemek Odası</span>
+      <span class="hb-name" id="hbName">İmaj</span>
+    </div>
+    <div class="hb-price" id="hbPrice">145.200 TL</div>
+    <button class="hb-open" id="hbOpen">İncele</button>
+    <div class="hb-arrows">
+      <button id="heroPrev" aria-label="Önceki">←</button>
+      <button id="heroNext" aria-label="Sonraki">→</button>
+    </div>
   </div>
 </section>
 
-<!-- Güven bandı -->
-<div class="ribbon" aria-label="Avantajlar">
-  <div class="ribbon-track">
-    <span>2 Yıl Garanti · Tüm ürünlerde</span><b>✦</b>
-    <span>Senetli Alışveriş · Kefilsiz, kredi kartsız</span><b>✦</b>
-    <span>Türkiye ve dünyaya gönderim · Belirli ürünlerde</span><b>✦</b>
-    <span>Güvenli Ödeme · 256 bit SSL</span><b>✦</b>
-    <span>2 Yıl Garanti · Tüm ürünlerde</span><b>✦</b>
-    <span>Senetli Alışveriş · Kefilsiz, kredi kartsız</span><b>✦</b>
-    <span>Türkiye ve dünyaya gönderim · Belirli ürünlerde</span><b>✦</b>
-    <span>Güvenli Ödeme · 256 bit SSL</span><b>✦</b>
-  </div>
-</div>
+<!-- Bilgi şeridi -->
+<section class="facts" aria-label="Avantajlar">
+  <div><b>2 yıl garanti</b><span>Tüm ürünlerde</span></div>
+  <div><b>Senetli alışveriş</b><span>Kefilsiz, kredi kartsız</span></div>
+  <div><b>Türkiye ve yurt dışına gönderim</b><span>Belirli ürünlerde</span></div>
+  <div><b>Güvenli ödeme</b><span>256 bit SSL</span></div>
+</section>
 
-<!-- Koleksiyonlar -->
-<section class="sec sec-ivory" id="koleksiyon">
-  <div class="sec-head reveal">
-    <p class="kicker">01 — Koleksiyonlar</p>
-    <h2>Her oda için <em>bir hikâye.</em></h2>
-    <p class="lead">Bir odaya tıklayın; koleksiyon önünüze açılsın.</p>
+<!-- Ürünler -->
+<section class="sec" id="koleksiyon">
+  <div class="sec-head">
+    <h2>Ürünler</h2>
+    <p>Showroomdaki en çok sorulan 18 model. Bir kategori seçin.</p>
   </div>
   <div class="rooms" id="rooms">
-    <button class="room reveal" data-tur="yatak" style="--img:url(img/kilyos-1.webp)">
-      <span class="room-no">01</span><span class="room-name">Yatak Odaları</span><span class="room-count">4 seçili model</span>
-    </button>
-    <button class="room reveal" data-tur="yemek" style="--img:url(img/gucci-1.webp)">
-      <span class="room-no">02</span><span class="room-name">Yemek Odaları</span><span class="room-count">5 seçili model</span>
-    </button>
-    <button class="room reveal" data-tur="koltuk" style="--img:url(img/lizbon-koltuk-1.webp)">
-      <span class="room-no">03</span><span class="room-name">Koltuk Takımları</span><span class="room-count">5 seçili model</span>
-    </button>
-    <button class="room reveal" data-tur="tv" style="--img:url(img/lizbon-tv.webp)">
-      <span class="room-no">04</span><span class="room-name">TV Üniteleri</span><span class="room-count">4 seçili model</span>
-    </button>
+    <button class="room" data-tur="yatak" style="--img:url(img/kilyos-1.webp)"><span class="room-name">Yatak odaları</span><span class="room-count">4 model</span></button>
+    <button class="room" data-tur="yemek" style="--img:url(img/gucci-1.webp)"><span class="room-name">Yemek odaları</span><span class="room-count">5 model</span></button>
+    <button class="room" data-tur="koltuk" style="--img:url(img/lizbon-koltuk-1.webp)"><span class="room-name">Koltuk takımları</span><span class="room-count">5 model</span></button>
+    <button class="room" data-tur="tv" style="--img:url(img/lizbon-tv.webp)"><span class="room-name">TV üniteleri</span><span class="room-count">4 model</span></button>
   </div>
-  <div class="shelf-bar reveal">
+  <div class="shelf-bar">
     <div class="chips" id="chips">
       <button class="chip is-on" data-tur="all">Tümü</button>
-      <button class="chip" data-tur="yatak">Yatak Odası</button>
-      <button class="chip" data-tur="yemek">Yemek Odası</button>
-      <button class="chip" data-tur="koltuk">Koltuk Takımı</button>
-      <button class="chip" data-tur="tv">TV Ünitesi</button>
+      <button class="chip" data-tur="yatak">Yatak odası</button>
+      <button class="chip" data-tur="yemek">Yemek odası</button>
+      <button class="chip" data-tur="koltuk">Koltuk takımı</button>
+      <button class="chip" data-tur="tv">TV ünitesi</button>
     </div>
     <div class="shelf-arrows">
       <button id="shelfPrev" aria-label="Önceki">←</button>
@@ -127,97 +106,76 @@
   <div class="shelf" id="shelf"></div>
 </section>
 
-<!-- Sahneyi keşfet -->
-<section class="sec sec-dark scene-sec">
-  <div class="scene-grid">
-    <div class="sec-head reveal">
-      <p class="kicker">02 — Sahneyi keşfet</p>
-      <h2>Fotoğrafa dokunun, <em>parçayı tanıyın.</em></h2>
-      <p class="lead">Noktalara dokunun: ürünü, fiyatını ve odanın renk paletini görün. Perde, halı ve aksesuar seçerken bu paleti kullanabilirsiniz.</p>
-      <div class="palette" id="palette" aria-label="Sahnenin renk paleti"></div>
-      <p class="palette-note">Renkler fotoğraftan anlık çıkarılır.</p>
+<!-- Düğün paketi -->
+<section class="sec sec-grey" id="paket">
+  <div class="sec-head">
+    <h2>Düğün paketini hesapla</h2>
+    <p>Her odadan bir model seçin. Toplamı, kampanya indirimini ve senetle aylık ödemeyi hemen görün; listeyi WhatsApp'tan bize gönderin.</p>
+  </div>
+  <div class="studio">
+    <div class="studio-main">
+      <div class="steps" id="steps"></div>
+      <div class="picks" id="picks"></div>
     </div>
-    <div class="scene reveal" id="scene">
-      <img src="img/solo-2.webp" alt="Solo Gold Luxury koltuk takımı sahnesi" id="sceneImg">
-      <button class="spot" style="left:42%;top:58%" data-id="solo"><i></i><span>Solo Gold Luxury Koltuk Takımı</span></button>
-      <button class="spot" style="left:13%;top:74%" data-info="Altın metal ayaklı orta sehpa ile takımın detay dili tamamlanır."><i></i><span>Altın detay dili</span></button>
-      <button class="spot" style="left:80%;top:30%" data-info="Mermer dokulu duvar ve krem kumaş: koleksiyonun önerilen sahne kurgusu."><i></i><span>Sahne önerisi</span></button>
+    <aside class="studio-side" id="summary">
+      <h3 class="sum-title">Paketiniz</h3>
+      <div class="sum-collage" id="sumCollage"></div>
+      <ul class="sum-list" id="sumList"></ul>
+      <div class="sum-row"><span>Toplam</span><strong id="sumTotal">0 TL</strong></div>
+      <div class="sum-row sum-save" id="sumSaveRow"><span>Kampanya indirimi</span><strong id="sumSave">0 TL</strong></div>
+      <div class="senet">
+        <div class="senet-head"><span>Senetle ödeme</span><output id="senetAy">10 ay</output></div>
+        <input type="range" min="2" max="12" value="10" id="senetRange" aria-label="Taksit sayısı">
+        <div class="senet-out"><span id="senetTutar">—</span><small>aylık, yaklaşık</small></div>
+        <p class="fine">Toplamın aya bölünmüş hâlidir. Vade ve peşinat mağazada belirlenir.</p>
+      </div>
+      <a class="btn btn-red btn-block" id="sumSend" href="#" target="_blank" rel="noopener">Listeyi WhatsApp'tan gönder</a>
+      <button class="btn-text" id="sumReset">Temizle</button>
+    </aside>
+  </div>
+</section>
+
+<!-- Sahne -->
+<section class="sec scene-sec">
+  <div class="scene-grid">
+    <div class="sec-head">
+      <h2>Bu salonda neler var?</h2>
+      <p>Fotoğraftaki noktalara dokunun. Altta odanın renkleri var; perde ve halı seçerken işinize yarar.</p>
+      <div class="palette" id="palette" aria-label="Fotoğrafın renkleri"></div>
+    </div>
+    <div class="scene" id="scene">
+      <img src="img/solo-2.webp" alt="Solo Gold Luxury koltuk takımı" id="sceneImg">
+      <button class="spot" style="left:42%;top:58%" data-id="solo"><i></i><span>Solo Gold Luxury</span></button>
+      <button class="spot" style="left:13%;top:74%" data-info="Altın ayaklı orta sehpa, takımın metal detaylarıyla aynı çizgide."><i></i><span>Orta sehpa</span></button>
+      <button class="spot" style="left:80%;top:30%" data-info="Krem kumaşı mermer desenli açık bir duvarla kullanmanızı öneriyoruz."><i></i><span>Duvar önerisi</span></button>
       <div class="spot-card" id="spotCard"></div>
     </div>
   </div>
 </section>
 
-<!-- Düğün paketi stüdyosu -->
-<section class="sec sec-ivory" id="paket">
-  <div class="sec-head reveal">
-    <p class="kicker">03 — Düğün Paketi Stüdyosu</p>
-    <h2>Evinizi <em>dört adımda</em> kurun.</h2>
-    <p class="lead">Her odadan bir model seçin; toplamı, kampanya kazancınızı ve senetli ödeme planını anında görün. Paketinizi tek tıkla mağazaya gönderin.</p>
-  </div>
-  <div class="studio">
-    <div class="studio-main reveal">
-      <div class="steps" id="steps"></div>
-      <div class="picks" id="picks"></div>
-    </div>
-    <aside class="studio-side reveal" id="summary">
-      <div class="sum-collage" id="sumCollage">
-        <div class="sum-empty">Seçtiğiniz parçalar burada bir araya gelir.</div>
-      </div>
-      <ul class="sum-list" id="sumList"></ul>
-      <div class="sum-row"><span>Paket toplamı</span><strong id="sumTotal">0 TL</strong></div>
-      <div class="sum-row sum-save" id="sumSaveRow"><span>Kampanya kazancınız</span><strong id="sumSave">0 TL</strong></div>
-      <div class="senet">
-        <div class="senet-head"><span>Senetli ödeme planı</span><output id="senetAy">10 ay</output></div>
-        <input type="range" min="2" max="12" value="10" id="senetRange" aria-label="Taksit sayısı">
-        <div class="senet-out"><span id="senetTutar">—</span><small>aylık yaklaşık · kefilsiz, kredi kartsız</small></div>
-        <p class="fine">Örnek bölüşümdür. Vade ve peşinat koşulları showroomda netleşir.</p>
-      </div>
-      <a class="btn btn-red btn-block" id="sumSend" href="#" target="_blank" rel="noopener">Paketimi WhatsApp'tan gönder</a>
-      <button class="btn-text" id="sumReset">Paketi sıfırla</button>
-    </aside>
-  </div>
-</section>
-
-<!-- Tarzını bul -->
-<section class="sec sec-sand" id="tarz">
-  <div class="quiz reveal">
+<!-- Test -->
+<section class="sec sec-grey" id="tarz">
+  <div class="quiz">
     <div class="quiz-side">
-      <p class="kicker">04 — Tarzını Bul</p>
-      <h2>Üç soruda <em>size en yakın</em> koleksiyon.</h2>
+      <h2>Hangi takım size uygun?</h2>
+      <p>Üç soruya cevap verin, size en yakın üç modeli gösterelim.</p>
       <div class="quiz-progress"><i id="quizBar"></i></div>
     </div>
     <div class="quiz-body" id="quiz"></div>
   </div>
 </section>
 
-<!-- Neden AHM -->
-<section class="sec sec-ivory promise-sec">
-  <div class="sec-head reveal">
-    <p class="kicker">05 — Söz veriyoruz</p>
-    <h2>Mobilya bir kez alınır. <em>Güven her gün yaşanır.</em></h2>
-  </div>
-  <div class="promises">
-    <article class="promise reveal"><span class="p-ico">II</span><h3>2 Yıl Garanti</h3><p>Tüm ürünlerimizde geçerli garanti ile içiniz rahat.</p></article>
-    <article class="promise reveal"><span class="p-ico">₺</span><h3>Senetli Alışveriş</h3><p>Kefilsiz ve kredi kartsız ödeme seçenekleriyle evinizi bugün kurun.</p></article>
-    <article class="promise reveal"><span class="p-ico">⟶</span><h3>Türkiye ve dünyaya gönderim</h3><p>Belirli ürünlerimizi bulunduğunuz yere gönderiyoruz.</p></article>
-    <article class="promise reveal"><span class="p-ico">◇</span><h3>Güvenli Ödeme</h3><p>256 bit SSL ile korunan ödeme altyapısı.</p></article>
-  </div>
-</section>
-
 <!-- Showroom -->
 <section class="sec sec-dark" id="showroom">
   <div class="show-grid">
-    <div class="show-photo reveal" style="--img:url(img/panjurlu-1.webp)">
-      <div class="show-badge"><span>Showroom</span><strong>Tekkeköy / Samsun</strong></div>
-    </div>
-    <div class="show-info reveal">
-      <p class="kicker">06 — Showroom</p>
-      <h2>Fotoğraf güzel. <em>Dokunmak daha güzel.</em></h2>
-      <p class="lead">Ziyaretinizi planlayın; seçtiğiniz koleksiyon sizin için hazır olsun. Gelemiyorsanız görüntülü showroom turu yapalım.</p>
+    <div class="show-photo" style="--img:url(img/panjurlu-1.webp)"></div>
+    <div class="show-info">
+      <h2>Showroomu ziyaret edin</h2>
+      <p class="show-lead">Gün ve saat seçin, seçtiğiniz ürünleri sizin için hazırlayalım. Gelemiyorsanız görüntülü arayıp showroomu gezdirelim.</p>
       <form class="visit" id="visit">
         <div class="seg" role="radiogroup" aria-label="Ziyaret türü">
-          <label><input type="radio" name="tip" value="Showroom ziyareti" checked><span>Showroom ziyareti</span></label>
-          <label><input type="radio" name="tip" value="Görüntülü showroom turu"><span>Görüntülü tur</span></label>
+          <label><input type="radio" name="tip" value="Showroom ziyareti" checked><span>Showroomda</span></label>
+          <label><input type="radio" name="tip" value="Görüntülü showroom turu"><span>Görüntülü arama</span></label>
         </div>
         <div class="days" id="days"></div>
         <div class="slots" id="slots">
@@ -227,11 +185,11 @@
           <button type="button" data-s="16:00">16:00</button>
           <button type="button" data-s="18:00">18:00</button>
         </div>
-        <button class="btn btn-red btn-block" type="submit">Randevumu WhatsApp'tan ilet</button>
-        <p class="fine">Saatler örnektir; ekibimiz onay için size dönüş yapar.</p>
+        <button class="btn btn-red btn-block" type="submit">Randevu iste</button>
+        <p class="fine">Talebiniz WhatsApp'tan bize ulaşır, saati birlikte netleştiririz.</p>
       </form>
       <div class="contact">
-        <div><span>Adres</span><p>Şabanoğlu Mah. Karadeniz Bulvarı No:14<br>Tekkeköy / Samsun</p><a href="https://www.google.com/maps/search/?api=1&query=AHM+Mobilya+Tekkek%C3%B6y+Samsun" target="_blank" rel="noopener">Yol tarifi al →</a></div>
+        <div><span>Adres</span><p>Şabanoğlu Mah. Karadeniz Bulvarı No:14<br>Tekkeköy / Samsun</p><a href="https://www.google.com/maps/search/?api=1&query=AHM+Mobilya+Tekkek%C3%B6y+Samsun" target="_blank" rel="noopener">Yol tarifi</a></div>
         <div><span>Telefon</span><p><a href="tel:+903622669796">0362 266 97 96</a><br><a href="tel:+905373112663">0537 311 26 63</a></p></div>
       </div>
     </div>
@@ -241,7 +199,6 @@
 <footer class="foot">
   <div class="foot-top">
     <img src="img/logo-beyaz.png" alt="AHM Mobilya" class="foot-logo">
-    <p class="foot-line">Yuvanızın <em>ilk imzası.</em></p>
     <div class="foot-social">
       <a href="https://www.instagram.com/ahmmobilyasamsun" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/ahmmobilyasamsun" target="_blank" rel="noopener">Facebook</a>
@@ -249,8 +206,8 @@
     </div>
   </div>
   <div class="foot-bottom">
-    <span>© 2026 AHM Mobilya · Samsun</span>
-    <span class="demo-note">Tasarım önerisi · <a href="https://www.sadecemedya.com" target="_blank" rel="noopener">Sadece Medya</a></span>
+    <span>© 2026 AHM Mobilya · Tekkeköy / Samsun</span>
+    <span class="demo-note">Tasarım önerisi: <a href="https://www.sadecemedya.com" target="_blank" rel="noopener">Sadece Medya</a></span>
   </div>
 </footer>
 
@@ -266,18 +223,18 @@
         <input type="range" min="0" max="100" value="50" id="mSlider" aria-label="Görseller arasında geçiş">
         <span class="m-handle" id="mHandle"></span>
       </div>
-      <p class="m-hint" id="mHint">Kaydırarak iki açıyı karşılaştırın</p>
+      <p class="m-hint" id="mHint">Ortadaki çizgiyi kaydırıp iki fotoğrafı karşılaştırın</p>
     </div>
     <div class="m-info">
-      <p class="kicker" id="mType"></p>
+      <p class="m-type" id="mType"></p>
       <h3 id="mTitle"></h3>
       <div class="m-price" id="mPrice"></div>
-      <div class="m-pal"><span>Odanın paleti</span><div class="palette sm" id="mPal"></div></div>
+      <div class="m-pal"><span>Odanın renkleri</span><div class="palette sm" id="mPal"></div></div>
       <div class="m-acts">
         <button class="btn btn-dark btn-block" id="mAdd">Pakete ekle</button>
-        <a class="btn btn-line-dark btn-block" id="mAsk" target="_blank" rel="noopener">WhatsApp'tan sor</a>
+        <a class="btn btn-line btn-block" id="mAsk" target="_blank" rel="noopener">WhatsApp'tan sor</a>
       </div>
-      <p class="fine">2 yıl garanti · Senetli alışveriş imkânı</p>
+      <p class="fine">2 yıl garanti · Senetli alışveriş</p>
     </div>
   </div>
 </div>
@@ -285,7 +242,7 @@
 <a class="wa-float" href="https://wa.me/903622669796?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">
   <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
 </a>
-<div class="pack-bar" id="packBar"><span><span id="pbCount">0 parça</span> · <strong id="pbTotal">0 TL</strong></span><button id="pbGo">Özeti gör</button></div>
+<div class="pack-bar" id="packBar"><span><span id="pbCount">0 ürün</span> · <strong id="pbTotal">0 TL</strong></span><button id="pbGo">Paketi gör</button></div>
 <div class="toast" id="toast"></div>
 
 <script src="data.js"></script>
