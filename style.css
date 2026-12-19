@@ -233,7 +233,10 @@ h2{font-size:clamp(36px,4.6vw,64px)}
 .foot-social{display:flex;gap:22px;font-size:15px}
 .foot-social a:hover{color:#fff}
 .foot-bottom{display:flex;justify-content:space-between;padding:20px 80px 0 0;font-size:13px;color:#888;gap:10px;flex-wrap:wrap}
-.demo-note a{text-decoration:underline;text-underline-offset:3px}
+.sm-imza{display:flex;align-items:center;gap:8px;font-size:14px;color:#9a9a9a}
+.sm-imza a{display:inline-flex;opacity:.9;transition:opacity .2s}.sm-imza a:hover{opacity:1}
+.sm-imza img{height:28px;width:auto;display:block}
+.foot-bottom{align-items:center}
 
 /* Pencere */
 .modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;visibility:hidden}
