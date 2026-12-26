@@ -13,3 +13,8 @@ Sadece Medya tarafından AHM Mobilya (Samsun) için hazırlanmış tasarım öne
 - **Showroom randevusu:** Gün/saat seçip ziyaret veya görüntülü tur talebini WhatsApp'tan iletme.
 
 Saf HTML/CSS/JS, kurulum gerektirmez. Ürün verisi: `data.js`.
+
+## Etkileşimli bölümler (26.12.2026)
+
+- **Odanı kur:** `kaynak/oda.js` + `kaynak/mobilya.js` (Three.js) → `node kaynak/derle.mjs <three kurulu node_modules>` ile `oda.js` üretilir. `oda.js` elle düzenlenmez. Bölüm yaklaşınca yüklenir. Parça ölçüleri `mobilya.js` içindeki `PARCA` listesinde, örnek değerlerdir; gerçek ölçüler gelince oradan değiştirilir.
+- **Kumaş + kendi salonun:** `kumas.js`, `img/truva-kesim.webp` (dekupe), `img/truva-kumas.webp` (kumaş maskesi). Renkler `RENK` listesinde. Yüklenen fotoğraf tarayıcıdan çıkmaz.

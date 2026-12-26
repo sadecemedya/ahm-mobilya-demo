@@ -10,7 +10,7 @@
 <link rel="icon" href="img/logo.png">
 <link rel="preload" href="fonts/CabinetGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -21,8 +21,9 @@
   </a>
   <nav class="nav-links" aria-label="Ana menü">
     <a href="#koleksiyon">Ürünler</a>
+    <a href="#oda">Odanı kur</a>
+    <a href="#kumas">Kumaş seç</a>
     <a href="#paket">Düğün paketi</a>
-    <a href="#tarz">Size uygun takım</a>
     <a href="#showroom">Showroom</a>
   </nav>
   <div class="nav-cta">
@@ -32,8 +33,9 @@
 </header>
 <div class="mnav" id="mnav">
   <a href="#koleksiyon">Ürünler</a>
+  <a href="#oda">Odanı kur</a>
+  <a href="#kumas">Kumaş seç</a>
   <a href="#paket">Düğün paketi</a>
-  <a href="#tarz">Size uygun takım</a>
   <a href="#showroom">Showroom</a>
   <a href="tel:+903622669796" class="mnav-tel">0362 266 97 96</a>
 </div>
@@ -48,10 +50,10 @@
   </div>
   <div class="hero-content">
     <h1 class="hero-title">Ev kuranların<br>mobilyacısı.</h1>
-    <p class="hero-sub">Yatak odası, yemek odası, koltuk takımı. Tekkeköy showroomumuzda görün, paketinizi buradan hesaplayın.</p>
+    <p class="hero-sub">Yatak odası, yemek odası, koltuk takımı. Odanızın ölçüsünü girin, takımı içine yerleştirin, sığıp sığmadığını almadan görün.</p>
     <div class="hero-actions">
-      <a href="#paket" class="btn btn-red">Düğün paketini hesapla</a>
-      <a href="#koleksiyon" class="btn btn-white">Ürünlere bak</a>
+      <a href="#oda" class="btn btn-red">Odanı 3 boyutlu kur</a>
+      <a href="#paket" class="btn btn-white">Düğün paketini hesapla</a>
     </div>
   </div>
   <p class="hero-hint" id="heroHint">Fareyi gezdirin, oda aydınlansın</p>
@@ -106,6 +108,47 @@
   <div class="shelf" id="shelf"></div>
 </section>
 
+<!-- Odanı kur (3D) -->
+<section class="sec oda-sec" id="oda">
+  <div class="sec-head">
+    <h2>Odanı kur, sığıyor mu gör</h2>
+    <p>Odanızın enini ve boyunu girin. Mobilyalar kendiliğinden yerleşsin, siz sürükleyip düzeltin. Akşam ışığında nasıl durduğuna da bakın.</p>
+  </div>
+  <div class="oda">
+    <div class="oda-sahne" id="odaSahne">
+      <canvas id="odaTuval" tabindex="0" aria-label="3 boyutlu oda. Seçili mobilyayı ok tuşlarıyla taşıyın, R ile döndürün."></canvas>
+      <p class="oda-bekle" id="odaBekle">Oda hazırlanıyor</p>
+      <div class="oda-ust">
+        <div class="oda-seg" id="odaSec"><button type="button" class="on" data-o="salon">Salon</button><button type="button" data-o="yatak">Yatak odası</button></div>
+        <div class="oda-seg" id="odaBakis"><button type="button" class="on" data-b="dis">Dışarıdan</button><button type="button" data-b="ust">Üstten</button><button type="button" data-b="ic">İçeriden</button></div>
+      </div>
+      <span class="olcu" id="olcuEn"></span><span class="olcu" id="olcuBoy"></span>
+      <div class="oda-arac" id="odaArac" hidden><div><b id="aracAd"></b><small id="aracOlcu"></small></div><button type="button" id="aracDondur">Döndür</button><button type="button" id="aracKaldir">Kaldır</button></div>
+      <div class="oda-alt">
+        <label class="oda-saat"><span id="odaSaatYazi">14:00</span><input type="range" id="odaSaat" min="8" max="22" step="0.25" value="14" aria-label="Günün saati"></label>
+        <p id="odaIpucu">Mobilyayı seçip sürükleyin, boş yerden tutup odayı çevirin</p>
+      </div>
+    </div>
+    <aside class="oda-panel">
+      <div class="oda-olcu">
+        <label><span>En</span><output id="odaEnY"></output><input type="range" id="odaEn" step="0.1" aria-label="Odanın eni"></label>
+        <label><span>Boy</span><output id="odaBoyY"></output><input type="range" id="odaBoy" step="0.1" aria-label="Odanın boyu"></label>
+      </div>
+      <div class="oda-sonuc" id="odaSonuc" aria-live="polite"></div>
+      <div id="odaModel"></div>
+      <div class="oda-renk"><div><span>Duvar</span><div class="oda-sw" id="odaDuvar"></div></div><div><span>Zemin</span><div class="oda-sw" id="odaZemin"></div></div></div>
+      <div class="oda-parca-bas"><span>Odadaki parçalar</span><button type="button" id="odaDiz">Yeniden yerleştir</button></div>
+      <div class="oda-parca" id="odaParca"></div>
+      <div class="oda-son">
+        <div class="oda-toplam" id="odaToplam"></div>
+        <button type="button" class="btn btn-red btn-block" id="odaWa">Odamı WhatsApp'tan gönder</button>
+        <div class="oda-ikili"><button type="button" class="btn btn-line" id="odaPakete">Pakete ekle</button><button type="button" class="btn btn-line" id="odaFoto">Görseli indir</button></div>
+        <p class="fine">Çizimler temsilidir, parça ölçüleri örnektir. Kesin ölçüyü mağazada birlikte alırız.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
 <!-- Düğün paketi -->
 <section class="sec sec-grey" id="paket">
   <div class="sec-head">
@@ -132,6 +175,34 @@
       <a class="btn btn-red btn-block" id="sumSend" href="#" target="_blank" rel="noopener">Listeyi WhatsApp'tan gönder</a>
       <button class="btn-text" id="sumReset">Temizle</button>
     </aside>
+  </div>
+</section>
+
+<!-- Kumaş ve kendi salonun -->
+<section class="sec kumas-sec" id="kumas">
+  <div class="kumas">
+    <div class="ks" id="ks">
+      <canvas id="ksTuval" width="1080" height="1080" role="img" aria-label="Truva koltuk, seçilen kumaş renginde"></canvas>
+      <p class="ks-ipucu" id="ksIpucu" hidden>Koltuğu sürükleyin, iki parmakla ya da tekerlekle büyütün</p>
+    </div>
+    <div class="ks-yan">
+      <h2>Truva'yı kendi salonunuzda görün</h2>
+      <p class="ks-giris">Bu koltuğun fotoğrafını showroomumuzda çektik. Kumaş rengini değiştirin, sonra salonunuzun fotoğrafını yükleyip içine koyun.</p>
+      <div class="ks-ad"><b id="ksAd"></b><span>Truva Koltuk Takımı · 114.500 TL</span></div>
+      <div class="ks-kartela" id="ksKartela"></div>
+      <div class="ks-foto">
+        <label class="btn btn-dark" for="ksDosya" id="ksYukle">Salonumun fotoğrafını yükle</label>
+        <input type="file" id="ksDosya" accept="image/*">
+        <button type="button" class="btn btn-line" id="ksOrnek">Örnek salonda dene</button>
+      </div>
+      <div class="ks-ayar" id="ksAyar" hidden>
+        <label><span>Boyut</span><input type="range" id="ksBoyut" min="25" max="130" value="62"></label>
+        <label><span>Işık</span><input type="range" id="ksIsik" min="55" max="130" value="100"></label>
+        <button type="button" class="btn-text" id="ksGeri">Showrooma dön</button>
+      </div>
+      <div class="oda-ikili"><button type="button" class="btn btn-red" id="ksPaylas">Görseli kaydet</button><a class="btn btn-line" id="ksWa" target="_blank" rel="noopener">Bu rengi sor</a></div>
+      <p class="fine">Fotoğrafınız telefonunuzdan çıkmaz, hiçbir yere yüklenmez. Renkler ekran önizlemesidir; mevcut kumaşları mağazaya sorun.</p>
+    </div>
   </div>
 </section>
 
@@ -233,6 +304,7 @@
       <div class="m-price" id="mPrice"></div>
       <div class="m-pal"><span>Odanın renkleri</span><div class="palette sm" id="mPal"></div></div>
       <div class="m-acts">
+        <button class="btn btn-red btn-block" id="mOda">3 boyutlu odada gör</button>
         <button class="btn btn-dark btn-block" id="mAdd">Pakete ekle</button>
         <a class="btn btn-line btn-block" id="mAsk" target="_blank" rel="noopener">WhatsApp'tan sor</a>
       </div>
@@ -247,7 +319,8 @@
 <div class="pack-bar" id="packBar"><span><span id="pbCount">0 ürün</span> · <strong id="pbTotal">0 TL</strong></span><button id="pbGo">Paketi gör</button></div>
 <div class="toast" id="toast"></div>
 
-<script src="data.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=4"></script>
+<script src="app.js?v=4"></script>
+<script src="kumas.js?v=4"></script>
 </body>
 </html>

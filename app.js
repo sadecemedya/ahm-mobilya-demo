@@ -40,8 +40,10 @@ hero.addEventListener("pointermove", e => {
   rTarget = Math.max(320, b.width * 0.26);
   if (!moved) { moved = true; $("#heroHint").classList.add("gone"); }
 });
-let t0 = performance.now();
+let t0 = performance.now(), heroVar = true;
+new IntersectionObserver(([e]) => heroVar = e.isIntersecting).observe(hero);
 (function loop(now) {
+  if (!heroVar) { requestAnimationFrame(loop); return; }
   if (!moved || !fine) {
     const t = (now - t0) / 1000;
     tx = 66 + Math.sin(t * 0.45) * 16; ty = 50 + Math.sin(t * 0.7) * 12;
@@ -188,6 +190,13 @@ renderStudio();
 $("#pbGo").onclick = () => $("#summary").scrollIntoView({ behavior: "smooth", block: "start" });
 new IntersectionObserver(es => es.forEach(e => $("#packBar").classList.toggle("on", e.isIntersecting))).observe($(".studio-main"));
 
+/* ---------- 3D oda (oda.js yaklaşınca yüklenir) ---------- */
+window.AHM = { byId, tl, img, wa, toast, state: () => state, pakete(ids) { if (!ids.length) { toast("Odada takım yok"); return; } ids.forEach(id => state[byId(id).tur] = id); save(); renderStudio(); toast("Odadaki takımlar paketinize eklendi"); } };
+let odaSoz;
+const odaYukle = () => odaSoz ||= new Promise((ok, no) => { const s = document.createElement("script"); s.src = "oda.js?v=4"; s.onload = () => window.AHM_ODA ? ($("#odaBekle").remove(), ok(window.AHM_ODA)) : no(); s.onerror = no; document.body.append(s); }).catch(() => { $("#odaBekle").textContent = "Bu cihaz 3 boyutlu görünümü açamadı. Odanızın ölçüsünü WhatsApp'tan yazın, yerleşimi biz çıkaralım."; });
+new IntersectionObserver((e, o) => { if (e.some(x => x.isIntersecting)) { o.disconnect(); odaYukle(); } }, { rootMargin: "900px" }).observe($("#oda"));
+$("#mOda").onclick = async () => { const id = mId; closeModal(); $("#oda").scrollIntoView({ behavior: "smooth" }); (await odaYukle())?.modelSec(id); };
+
 /* ---------- Tarzını bul ---------- */
 const SORULAR = [
   { k: "ton", q: "Evinizde hangi renkler ağır basıyor?", o: [
@@ -246,3 +255,5 @@ $("#visit").onsubmit = e => {
   open(wa(`Merhaba, ${pickDay} günü saat ${pickSlot} için ${tip.toLowerCase()} planlamak istiyorum.${sel.length ? `\nİlgilendiğim ürünler: ${sel.map(u => u.ad + " " + u.turAd).join(", ")}` : ""}`), "_blank");
 };
 })();
+/* Kendi WhatsApp düğmesi olan bölümlerde yüzen düğme gizlenir */
+(() => { const w = document.querySelector(".wa-float"), g = new Set(); const o = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? g.add(e.target) : g.delete(e.target)); w.classList.toggle("gizli", g.size > 0); }, { rootMargin: "-45% 0px -45% 0px" }); document.querySelectorAll("#oda,#kumas").forEach(s => o.observe(s)); })();
